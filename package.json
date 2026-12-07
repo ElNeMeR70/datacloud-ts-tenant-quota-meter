@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/datacloud-ts-tenant-quota-meter",
+  "version": "1.0.0",
+  "description": "Multi-tenant daily/monthly API quota enforcer computing overage units.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
